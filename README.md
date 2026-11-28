@@ -2,6 +2,8 @@
 
 FileFrame is a browser-based file-to-image converter built with React, Vite, and Tailwind CSS.
 
+This software owner is SK Rijwan
+
 ```sh
 npm install
 npm run dev
